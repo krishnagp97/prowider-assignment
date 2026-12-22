@@ -58,3 +58,5 @@ npm run dev
 | `/api/notifications/retry` | `POST` | Retry failed `NotificationLog` entries |
 | `/api/leads/retry-pending` | `POST` | Retry `PENDING_ALLOCATION` leads |
 | `/api/test-tools` | `GET` / `POST` | Protected testing endpoints (`x-test-tools-secret` header) |
+
+**Testing Panel (`/test-tools`) Password:** `prowider-admin-secret-2026` (or the value of `TEST_TOOLS_SECRET` in your environment).
