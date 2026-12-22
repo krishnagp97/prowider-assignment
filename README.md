@@ -4,6 +4,7 @@
 
 A full-stack lead generation and automatic distribution platform built with **Next.js (App Router, TypeScript)**, **PostgreSQL (Neon)**, and **Prisma ORM**.
 
+**Testing Panel (`/test-tools`) Password:** `prowider-admin-secret-2026` .
 ---
 
 ## 1. Installation & Local Setup
@@ -59,4 +60,4 @@ npm run dev
 | `/api/leads/retry-pending` | `POST` | Retry `PENDING_ALLOCATION` leads |
 | `/api/test-tools` | `GET` / `POST` | Protected testing endpoints (`x-test-tools-secret` header) |
 
-**Testing Panel (`/test-tools`) Password:** `prowider-admin-secret-2026` (or the value of `TEST_TOOLS_SECRET` in your environment).
+
